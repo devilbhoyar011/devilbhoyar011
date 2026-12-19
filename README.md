@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m a python Developer and an Agentic AI Developer.<br>👯 I’m looking to collaborate on python projects.<br>🤝 I’m looking for help with data science & data analytics.<br>🌱 I’m currently learning python for data science.<br>💬 Ask me about CS<br>
+🔭 I’m a python Developer and an Agentic AI Developer.<br>👯 I’m looking to collaborate on python projects.<br>🤝 I’m looking for help with data science & data analytics.<br>🌱 I’m currently learning python for data science & data analytics.<br>💬 Ask me about CS<br>
 
 
 # 💻 Tech Stack:
